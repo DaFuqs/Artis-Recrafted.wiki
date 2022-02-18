@@ -65,6 +65,7 @@ Below are examples of two tables, showcasing various things you can define. Scro
 Right clicking a fleting table will bring up a 1x3 crafting grid, including a catalyst slot
 
 ```
+{
   "tables": {
     "minecraft:fletching_table": {
       "type": "existing_block",
@@ -74,12 +75,14 @@ Right clicking a fleting table will bring up a 1x3 crafting grid, including a ca
       "catalyst_slot": true
     }
   }
+}
 ```
 
 # Example - Existing Item Table
 Right clicking a stick will bring up a 2x3 crafting grid
 
 ```
+{
   "tables": {
     "minecraft:stick": {
       "type": "existing_item",
@@ -87,4 +90,5 @@ Right clicking a stick will bring up a 2x3 crafting grid
       "height": 3
     }
   }
+}
 ```
