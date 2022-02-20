@@ -16,8 +16,8 @@ The type field in a recipe JSON will be the ID of the table immediately appended
 
 The key difference in an Artis recipe is the existence of the catalyst and cost fields. The catalyst field takes a standard ingredient, and cost takes a number. These are used for the catalyst and its cost as described above.
 
-# Example
-This sample code will be for a table registered as `test_table` at file data/artis/recipes/crafting_test.json:
+# Example: Shaped Recipe
+This sample recipe will be for a table registered as `test_table` at file data/artis/recipes/crafting_test.json:
 
 ```
 {
@@ -41,3 +41,26 @@ This sample code will be for a table registered as `test_table` at file data/art
    "cost": 10
 }
 ```
+
+# Example: Shapeless Recipe
+This sample recipe will be for a table registered as `test_table66` at file data/artis/recipes/test_table66_shapeless.json:
+
+```
+{
+  "type": "artis:test_table66_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "minecraft:stone_axe"
+    }
+  ],
+  "result": {
+    "item": "minecraft:cobbled_deepslate"
+  }
+ } 
+```
+
+# More Examples
+You can find more examples in the demo datapack at https://github.com/DaFuqs/Artis-Recrafted/tree/1.18/examples
