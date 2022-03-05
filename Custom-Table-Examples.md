@@ -64,6 +64,7 @@ Below are examples of two tables, showcasing various things you can define. Scro
 # Example - Existing Block Table
 Right clicking a fleting table will bring up a 1x3 crafting grid, including a catalyst slot.
 Use `"minecraft:fletching_table_shaped"` or `"minecraft:fletching_table_shapeless"` as recipe type.
+Because Fabrics mod load order is nondeterministic you should always use a `"display_name"` when referencing blocks from other mods, otherwise artis may not be able to fetch that blocks name.
 
 ```
 {
@@ -74,7 +75,15 @@ Use `"minecraft:fletching_table_shaped"` or `"minecraft:fletching_table_shapeles
       "width": 1,
       "height": 3,
       "catalyst_slot": true
-    }
+    },
+    "spectrum:white_block": {
+      "type": "existing_block",
+      "display_name": "White Crafting",
+      "normal_recipes": true,
+      "width": 1,
+      "height": 3,
+      "catalyst_slot": true
+    },
   }
 }
 ```
