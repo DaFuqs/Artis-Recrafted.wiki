@@ -62,7 +62,8 @@ Below are examples of two tables, showcasing various things you can define. Scro
 ```
 
 # Example - Existing Block Table
-Right clicking a fleting table will bring up a 1x3 crafting grid, including a catalyst slot
+Right clicking a fleting table will bring up a 1x3 crafting grid, including a catalyst slot.
+Use `"minecraft:fletching_table_shaped"` or `"minecraft:fletching_table_shapeless"` as recipe type.
 
 ```
 {
