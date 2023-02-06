@@ -50,7 +50,7 @@ Requiring 10 Iron shovels (unstackable items) as input
 }
 ```
 
-Requiring 100 Feathers (> max stack size) as input, using lots of fuel, but not consuming the feathers on craft.
+Requiring 100 Feathers (>max stack size) as input, using lots of fuel while not consuming the feathers on craft.
 ```json
 {
   "type": "artis:condenser",
