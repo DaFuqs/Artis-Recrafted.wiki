@@ -31,13 +31,13 @@ Recipes are written in json and supplied via data pack, just like Vanilla and Ar
 
 ## Examples
 
-Requiring 10 Iron shovels (unstackable items) as input
+Requiring 100 Iron shovels (unstackable items) as input
 ```json
 {
   "type": "artis:condenser",
   "input": {
     "item": "minecraft:iron_shovel",
-    "count": 10
+    "count": 100
   },
   "fuel_per_tick": 0,
   "preserves_input": true,
