@@ -7,7 +7,7 @@ The Matter Compressor is an advanced Furnace, capable of holding insane amounts 
 - Inputs support counts > the items max stack size
 - Outputs support NBT
 - Outputs support a count
-- The amount of usef fuel per tick can vary per recipe (recipes can also be set to not consume furnace fuel at all)
+- The amount of used fuel per tick can vary per recipe (recipes can also be set to not consume furnace fuel at all)
 - Recipes can be set to not use up the input item(s)
 - The time each recipe takes is configurable
 - Retains it's inventory when broken (to prevent hundrets of spilled items causing lag)
@@ -23,7 +23,7 @@ The Matter Compressor is an advanced Furnace, capable of holding insane amounts 
 Recipes are written in json and supplied via data pack, just like Vanilla and Artis Crafting recipes. Recipe Type is `artis:condenser`.
 
 - `group`: The recipe group string, used to cluster the recipe in recipe view mods, if they support it (optional; default: ``)
-- `input`: An [IngredientStack](https://github.com/devs-immortal/Incubus-Core/wiki/1.-IngredientStacks), containing the sub tags `item`, `count` (optional) and a [nbt matchbook](matchbook) (optional)
+- `input`: An [IngredientStack](https://github.com/devs-immortal/Incubus-Core/wiki/1.-IngredientStacks), containing the sub tags `item`, `count` (optional) and a [nbt matchbook](https://github.com/devs-immortal/Incubus-Core/wiki/1.2-NBT-matching-via-Matchbooks) (optional)
 - `fuel_per_tick`: How much fuel will be consumed per tick when smelting (optional; default: `1`)
 - `time`: How many ticks the recipe takes to process (optional; default: `200`)
 - `preserves_input`: `true` if the input should not be used up (optional; default: `false`)
@@ -31,7 +31,7 @@ Recipes are written in json and supplied via data pack, just like Vanilla and Ar
 
 ## Examples
 
-Requiring 100 Iron shovels (unstackable items) as input
+Requiring 10 Iron shovels (unstackable items) as input
 ```json
 {
   "type": "artis:condenser",
