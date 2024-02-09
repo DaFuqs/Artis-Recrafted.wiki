@@ -39,7 +39,8 @@ For all possible values for `material_color` and `sounds` check the list at http
 The width and height parameters can technically be any number between 1 and 9. However, it is not recommended to have either a width or height above 7 slots. This can cause some issues with auto-sized guis, due to the gui simply being too large to fit on a standard screen.
 
 # Examples
-# Examples - Dedicated Tables
+
+## Dedicated Tables
 Below are examples of two tables, showcasing various things you can define. Scroll further down for more info on options for tables.
 Use `"artis:test_table_shaped"` or `"artis:test_table_shapeless"` as recipe type.
 
@@ -103,7 +104,7 @@ Use `"artis:test_table_shaped"` or `"artis:test_table_shapeless"` as recipe type
 }
 ```
 
-# Example - Existing Block Table
+## Existing Block Table
 Right clicking a fleting table will bring up a 1x3 crafting grid, including a catalyst slot. Use `"minecraft:fletching_table_shaped"` or `"minecraft:fletching_table_shapeless"` as recipe type.
 
 Because Fabrics mod load order is nondeterministic you should always use a `"display_name"` when referencing blocks from other mods, otherwise Artis may not be able to fetch that blocks name.
@@ -130,7 +131,7 @@ Because Fabrics mod load order is nondeterministic you should always use a `"dis
 }
 ```
 
-# Example - Existing Item Table
+## Existing Item Table
 Right clicking a stick will bring up a 2x3 crafting grid. Use `"minecraft:stick_shaped"` or `"minecraft:stick_shapeless"` as recipe type.
 
 Because Fabrics mod load order is nondeterministic you should always use a `"display_name"` when referencing items from other mods, otherwise Artis may not be able to fetch that blocks name.
